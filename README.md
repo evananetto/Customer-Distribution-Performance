@@ -37,4 +37,5 @@ The dashboard is shared for portfolio and demonstration purposes only.
 **Customer Distribution Performance — Branch Mapping Data**
 
 **Tool:** Power BI
+
 **Project Type:** Business Intelligence / Data Analytics
